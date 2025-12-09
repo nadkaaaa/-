@@ -22,7 +22,7 @@ namespace WindowsFormsApplication1
                 int Guests = (int)numericUpDown1.Value;
 
                 string connectionString =
-                    @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=""C:\Users\Надежда\Desktop\тимонина\Reservations.accdb"";";
+                    @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=""C:\Users\Надя\Проект\Reservations.accdb"";";
 
                 using (OleDbConnection dbConnection = new OleDbConnection(connectionString))
                 {
