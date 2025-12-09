@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.cache
+*.pdb
+*.exe
+*.dll
+*.tmp
+*.log
+*.accdb.laccdb
+TestResults/
+packages/
